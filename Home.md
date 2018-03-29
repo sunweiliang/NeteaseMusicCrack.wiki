@@ -1,5 +1,5 @@
 
-## 网易云音乐是一款专注于发现与分享的音乐产品...（官网摘的）
+## 网易云音乐是一款...（官网摘的）
 
 ## 干正事：
 网易云音乐有些曲目听是可以的，但是下载需要VIP，不出意外，是可以拿到试听地址添加到下载地址上的。
@@ -19,7 +19,7 @@ NMAppDelegate里面有一些初始化广告的动作...
 
 还有其他的，我忘记了
 
-附上可以直接运行的工程：https://github.com/sunweiliang/NeteaseMusicCrack/wiki
+附上可以直接运行的工程：https://github.com/sunweiliang/NeteaseMusicCrack
 
 ## 最后，希望大家可以多多支持网易云。
 
